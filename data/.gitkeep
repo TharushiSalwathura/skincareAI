@@ -1,0 +1,4 @@
+# Place 20+ beauty / skincare product documentation PDFs in this folder.
+# Then run: python ingest.py --reset
+#
+# Or generate demo PDFs with: python generate_sample_data.py
