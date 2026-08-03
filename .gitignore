@@ -8,7 +8,6 @@ env/
 .streamlit/secrets.toml
 
 # Vector store & caches
-chroma_db/
 __pycache__/
 *.py[cod]
 *$py.class
