@@ -1,0 +1,31 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets & env
+.env
+.streamlit/secrets.toml
+
+# Vector store & caches
+chroma_db/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Model / embedding caches
+.cache/
+*.gguf
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Generated PDFs may be large; keep generator, ignore optional dumps
+# Uncomment next line if you do not want to commit sample PDFs:
+# data/*.pdf
